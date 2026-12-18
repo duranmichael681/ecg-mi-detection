@@ -1,0 +1,7 @@
+ptb-xl/
+ptb-xl.zip
+*.npy
+*.pt
+labels.csv
+__pycache__/
+.DS_Store
